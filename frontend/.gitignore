@@ -36,3 +36,6 @@ yarn-error.*
 
 # environment variables file
 .env
+
+package-lock.json
+yarn.lock
