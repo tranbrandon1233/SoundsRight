@@ -83,4 +83,3 @@ This project is licensed under the MIT License.
 
 ---
 
-Would you like me to make this README **developer-focused** (setup-heavy, detailed API docs) or **user-focused** (showcasing features, screenshots, demo link)?
